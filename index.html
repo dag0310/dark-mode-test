@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dark Mode Test</title>
+  <style>
+  body {
+    background: #ddd;
+  }
+  .light {
+    display: block;
+    color: #222;
+  }
+  .dark {
+    display: none;
+    color: #ddd;
+  }
+  @media (prefers-color-scheme: dark) {
+    body {
+      background: #222;
+    }
+    .light {
+      display: none;
+    }
+    .dark {
+      display: block;
+    }
+  }
+  </style>
+<body>
+  <h1 class="light">Your browser is not in dark mode and/or doesn't respect the user's dark choice in the OS</h1>
+  <h1 class="dark">Your browser is in dark mode and/or respects the user's dark choice in the OS</h1>
+</body>
+</html>
